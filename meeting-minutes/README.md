@@ -12,3 +12,4 @@
 | Dec 2, 2026  | openQSE QRI ISC submission | Multiple | [minutes-261202.md](https://github.com/openQSE/wg-qri/blob/main/meeting-minutes/2026/meeting-261202.md) | NA |
 | Dec 8, 2026  | openQSE QRI ISC submission | Multiple | [minutes-261208.md](https://github.com/openQSE/wg-qri/blob/main/meeting-minutes/2026/meeting-261208.md) | NA |
 | Dec 15, 2026  | openQSE QRI ISC submission | Multiple | [minutes-261215.md](https://github.com/openQSE/wg-qri/blob/main/meeting-minutes/2026/meeting-261215.md) | NA |
+| Dec 21, 2026  | openQSE QRI ISC submission | Multiple | [minutes-261221.md](https://github.com/openQSE/wg-qri/blob/main/meeting-minutes/2026/meeting-261221.md) | NA |
